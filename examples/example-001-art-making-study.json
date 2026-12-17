@@ -1,0 +1,42 @@
+{
+  "record_id": "playcounts-v0-example-001",
+  "source": {
+    "citation": "Kaimal, G., Ray, K. and Muniz, J. (2016). Reduction of Cortisol Levels and Participants' Responses Following Art Making. Art Therapy 33(2): 74-80.",
+    "link": "https://doi.org/10.1080/07421656.2016.1166832",
+    "type": [
+      "published_study"
+    ]
+  },
+  "practice_name": {
+    "name": "Art making",
+    "language_code": "en"
+  },
+  "modality": [
+    "visual_making_arts"
+  ],
+  "setting_and_access": {
+    "setting_type": "clinical_or_research",
+    "setting_detail": "Art therapy studio in a university building, as part of a research study",
+    "schedule": "One session of about 45 minutes of art making",
+    "access_and_barriers": "not_reported_in_source"
+  },
+  "wellbeing_and_connection": {
+    "reported_outcomes": [
+      "Lower salivary cortisol after art making in about 75% of 39 adults (30 of 39)",
+      "Written responses from participants about the experience"
+    ],
+    "connection_dimensions": [],
+    "connection_note": "not_reported_in_source"
+  },
+  "provenance": {
+    "originators": [
+      "Girija Kaimal",
+      "Kendra Ray",
+      "Juan Muniz"
+    ],
+    "source_claim": "About 75% of 39 adults aged 18 to 59 had lower cortisol after about 45 minutes of art making."
+  },
+  "community_governance": "not_applicable_or_unspecified (published study, with no community terms for reuse)",
+  "fit_notes": "The kind of play, the setting, the session length and the biomarker all fit cleanly. A single study session says nothing about whether people can keep coming back: cost, space, transit and caregiving are all unreported. Treating a study like this as a stand-in for everyday community play would leave those barriers out of the picture.",
+  "personal_data_stored": false
+}

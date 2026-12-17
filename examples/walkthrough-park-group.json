@@ -1,0 +1,48 @@
+{
+  "record_id": "playcounts-v0-walkthrough-001",
+  "source": {
+    "citation": "Composite illustration written for this repository. Not a real group.",
+    "type": [
+      "composite_illustration"
+    ]
+  },
+  "practice_name": {
+    "name": "Saturday park movement, music and art",
+    "language_code": "en"
+  },
+  "modality": [
+    "movement_dance",
+    "music_sound",
+    "visual_making_arts",
+    "social_gathering"
+  ],
+  "setting_and_access": {
+    "setting_type": "public_outdoor",
+    "schedule": "Weekly, Saturday afternoons, about 90 minutes, sensitive to weather",
+    "access_and_barriers": [
+      "Free to join",
+      "Park permit rules limit where the group can set up",
+      "Rain and heat cancel some sessions each season"
+    ]
+  },
+  "wellbeing_and_connection": {
+    "reported_outcomes": [
+      "Organizers observe people leaving less tense"
+    ],
+    "connection_dimensions": [
+      "Joy",
+      "Connection among neighbors",
+      "Shared belonging"
+    ],
+    "connection_note": "Neighbors who never talked now look out for each other."
+  },
+  "provenance": {
+    "originators": [
+      "The organizing group (composite)"
+    ],
+    "source_claim": "Organizer observations, with no clinical scale used."
+  },
+  "community_governance": "Group-level summary only. No individual health or personal data stored.",
+  "fit_notes": "Every part of the organizer's notes found a place, including the permit and weather barriers that a standard attendance count would drop.",
+  "personal_data_stored": false
+}

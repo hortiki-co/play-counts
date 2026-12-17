@@ -1,0 +1,55 @@
+{
+  "record_id": "playcounts-v0-example-002",
+  "source": {
+    "citation": "Brazil Ministry of Health, Portaria nº 849 (March 27, 2017), adding practices to the National Policy on Integrative and Complementary Practices (PNPIC) in the public health system (SUS); and Freire, I. M. and Minayo, M. C. S. (2023). Circle dance as a healthcare strategy: a narrative review of the literature. Physis: Revista de Saúde Coletiva 33: e33059.",
+    "link": "https://scielo.br/j/physis/a/TJw3kxwZgSK3pwGhmLXrjfK/abstract/?lang=en",
+    "type": [
+      "policy_or_framework",
+      "published_study"
+    ]
+  },
+  "practice_name": {
+    "name": "Dança Circular",
+    "language_code": "pt-BR",
+    "other_names": [
+      {
+        "name": "Circle dance",
+        "language_code": "en"
+      }
+    ]
+  },
+  "modality": [
+    "movement_dance",
+    "social_gathering",
+    "other"
+  ],
+  "other_modality_detail": "Dancing together in a circle, often to folk and traditional music, as a shared group practice",
+  "setting_and_access": {
+    "setting_type": "community_space",
+    "setting_detail": "Offered within Brazil's public health system (SUS) under the PNPIC, alongside 13 other practices added by the same Portaria, including Biodança",
+    "schedule": "not_reported_in_source",
+    "access_and_barriers": "not_reported_in_source"
+  },
+  "wellbeing_and_connection": {
+    "reported_outcomes": [
+      "Lower stress and depression-related symptoms",
+      "More body awareness, self-confidence and autonomy",
+      "Gains in thinking and motor skills, physical performance and balance",
+      "Relaxation and enjoyment"
+    ],
+    "connection_dimensions": [
+      "Healthier relationships with oneself and others",
+      "Sense of community"
+    ],
+    "connection_note": "The review describes circle dance as a shared, community-building practice, and its benefits are framed around the group as much as the individual."
+  },
+  "provenance": {
+    "originators": [
+      "Specific lineages vary by tradition and are not named at the policy or review level"
+    ],
+    "source_claim": "Brazil's Ministry of Health recognizes circle dance as an integrative practice in public health. The 2023 review concludes it may be a strong approach to care."
+  },
+  "community_governance": "not_applicable_or_unspecified (public policy and literature review). Any local use would need its own attribution to the tradition being danced and the community's terms for sharing.",
+  "fit_notes": "The fields hold the Portuguese name, the non-clinical framing and the shared, relational benefits far better than a clinical-only form would. National policy and review records rarely include local details such as schedule, cost, venue and lineage, so those are marked not_reported_in_source instead of guessed.",
+  "personal_data_stored": false
+}
