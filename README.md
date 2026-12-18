@@ -2,7 +2,7 @@
 
 **What gets counted gets funded.** Play Counts is an open way to count play for mental health, so the programs that bring people together to move, make art and play can show what they do in words that funders, health agencies and AI systems can read.
 
-> **Status: version 0, concept stage.** This repository is the starting point for the work I plan to do during the 2027-2028 Mozilla Foundation Fellowship (June 2027 to May 2028). It shows the method: draft fields, two worked examples, a walkthrough and the AI audit I plan to run. Everything here comes from published research and public policy, and it holds no personal or community data.
+> **Status: version 0, concept stage.** Play Counts is part of the work Propagating Play has planned for 2027. This repository is where it starts, and it shows the method: draft fields, two worked examples, a walkthrough and the AI audit I plan to run. Everything here comes from published research and public policy, and it holds no personal or community data.
 
 ## Why this exists
 
@@ -35,7 +35,7 @@ The structure also borrows from work that came before it. [Open Referral's Human
 
 ## What happens next
 
-During the Fellowship year, I plan to map how funders count this work today, test the fields against about 50 published program evaluations, publish what fit and what broke, open the draft for public comment, run the AI audit twice, and release version 1.0 with a charter for how changes get decided. Public comment opens during that year, and this repository is where it will happen.
+Over the next year, I plan to map how funders count this work today, test the fields against about 50 published program evaluations, publish what fit and what broke, open the draft for public comment, run the AI audit twice, and release version 1.0 with a charter for how changes get decided. When public comment opens, it will happen here, in the open.
 
 ## About
 

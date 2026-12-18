@@ -2,7 +2,7 @@
 
 More people now ask AI systems what helps with stress, what counts as evidence, and what funders want to see. If those answers lean on clinical and Western sources, community play drops out of the picture before anyone fills in a form. This protocol is how Play Counts will test that, in a way anyone can repeat.
 
-> **Status:** this is the method only. No audit has been run yet. The plan for the Fellowship year is two rounds, with the full results and scores published.
+> **Status:** this is the method only. No audit has been run yet. The plan for 2027 is two rounds, with the full results and scores published.
 
 ## The questions behind it
 

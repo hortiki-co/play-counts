@@ -1,6 +1,6 @@
 # Play Counts V0 fields
 
-Version 0, concept stage. These fields are a first draft, written to be tested against published programs during the 2027-2028 Fellowship year and changed in the open.
+Version 0, concept stage. These fields are a first draft. I plan to test them against published programs in 2027 and change them in the open.
 
 The form a practitioner sees stays short. The first five fields show by default. The rest open when someone needs them, so a small group can fill in a record in a few minutes and a researcher can still add depth.
 
@@ -48,4 +48,4 @@ What a community has said about consent, sharing, commercial use and credit, fol
 
 ### `fit_notes`
 What fit the fields cleanly, and where the categories broke, missed something important or leaned toward clinical or Western framing.
-**Why:** every place the fields break is evidence for the next draft. These notes are how the standard improves during the Fellowship year.
+**Why:** every place the fields break is evidence for the next draft. These notes are how the standard improves as the work goes on.
